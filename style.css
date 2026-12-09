@@ -47,6 +47,8 @@ h1 {
 .lead { color: var(--ink); }
 
 .fact { margin-top: 2.5rem; font-size: 1.125rem; max-width: 42ch; line-height: 1.4; text-wrap: balance; }
+.facts { margin-top: 1rem; padding: 0; list-style: none; font-size: 1rem; line-height: 1.6; opacity: .85; }
+.facts li::before { content: "· "; }
 .mail { margin-top: .75rem; font-size: 1.125rem; }
 a {
   color: var(--ink);
@@ -82,3 +84,9 @@ footer p + p { margin-top: .25rem; }
 .prose strong { font-weight: 600; }
 .prose a, .legal footer a { display: inline; min-height: 0; padding: 0; }
 .legal footer a { display: inline-block; padding: .75rem .25rem; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; width: min(520px, 100%); margin: 1.5rem auto 0; }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 1rem; text-align: left; color: var(--quiet); line-height: 1.4; }
+.card svg { width: 22px; height: 22px; fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.card-k { color: var(--ink); font-weight: 600; margin-top: .5rem; }
+.card-s { font-size: .85rem; margin-top: .5rem; color: var(--line); }
